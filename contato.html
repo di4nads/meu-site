@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato | Diana Silva</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">DS</a>
+    <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="sobre.html">Sobre Mim</a></li>
+      <li><a href="habilidades.html">Habilidades</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a href="contato.html" class="active">Contato</a></li>
+    </ul>
+    
+  </nav>
+
+  <main class="page-main">
+    <div class="page-header">
+      <span class="page-tag">04</span>
+      <h1 class="page-title">Entre em <em>Contato</em></h1>
+    </div>
+
+    <section class="contact-section">
+      <div class="contact-info">
+        <h2>Vamos conversar! </h2>
+        <p>Estou sempre aberta a novas oportunidades, colaborações ou apenas uma boa troca de ideias sobre tecnologia e design.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>dianadasilv4ds@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-linkedin"></i>
+            <span>linkedin.com/in/dianasilvati</span>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-github"></i>
+            <span>github.com/di4nads</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <div id="form-success" class="form-success" style="display:none;">
+          <i class="fas fa-check-circle"></i>
+          <p>Mensagem enviada com sucesso!</p>
+        </div>
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" />
+            <span class="form-error" id="erro-nome"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" />
+            <span class="form-error" id="erro-email"></span>
+          </div>
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+            <span class="form-error" id="erro-mensagem"></span>
+          </div>
+          <button type="submit" class="btn-primary full-width">
+            Enviar mensagem <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-socials">
+        <a href= https://github.com/di4nads aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href=https://www.linkedin.com/in/dianasilvati aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Diana Silva. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

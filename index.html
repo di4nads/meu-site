@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diana da Silva</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="home">
+    <nav class="navbar">
+      <div class="nav-logo">DS</div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="sobre.html">Sobre Mim</a></li>
+        <li><a href="habilidades.html">Habilidades</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+        <i class="fas fa-moon"></i>
+      </button>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-text">
+        <span class="hero-greeting">Olá, eu sou</span>
+        <h1 class="hero-name">Diana<br/><em>Silva</em></h1>
+        <p class="hero-role">Estudante de Ciência da Computação<br/>& Entusiasta de Front-end</p>
+        <div class="hero-btns">
+          <a href="sobre.html" class="btn-primary">Conheça-me</a>
+          <a href="projetos.html" class="btn-outline">Ver Projetos</a>
+        </div>
+      </div>
+      <div class="hero-decoration">
+        <div class="blob"></div>
+        <div class="initials-card">DS</div>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- MINI PREVIEW das seções -->
+  <section class="sections-preview">
+    <a href="sobre.html" class="preview-card">
+      <div class="preview-icon"><i class="fas fa-user"></i></div>
+      <h3>Sobre Mim</h3>
+      <p>Minha história, curso e interesses</p>
+      <span class="preview-arrow"><i class="fas fa-arrow-right"></i></span>
+    </a>
+    <a href="habilidades.html" class="preview-card">
+      <div class="preview-icon"><i class="fas fa-code"></i></div>
+      <h3>Habilidades</h3>
+      <p>Tecnologias e ferramentas que domino</p>
+      <span class="preview-arrow"><i class="fas fa-arrow-right"></i></span>
+    </a>
+    <a href="projetos.html" class="preview-card">
+      <div class="preview-icon"><i class="fas fa-folder-open"></i></div>
+      <h3>Projetos</h3>
+      <p>TEKA e Alfabetiza em destaque</p>
+      <span class="preview-arrow"><i class="fas fa-arrow-right"></i></span>
+    </a>
+    <a href="contato.html" class="preview-card">
+      <div class="preview-icon"><i class="fas fa-envelope"></i></div>
+      <h3>Contato</h3>
+      <p>Vamos conversar!</p>
+      <span class="preview-arrow"><i class="fas fa-arrow-right"></i></span>
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-socials">
+        <a href=https://github.com/di4nads aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href=https://www.linkedin.com/in/dianasilvati aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Diana Silva. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projetos | Diana da Silva</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">DS</a>
+    <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="sobre.html">Sobre Mim</a></li>
+      <li><a href="habilidades.html">Habilidades</a></li>
+      <li><a href="projetos.html" class="active">Projetos</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    
+  </nav>
+
+  <main class="page-main">
+    <div class="page-header">
+      <span class="page-tag">03</span>
+      <h1 class="page-title">Meus <em>Projetos</em></h1>
+    </div>
+
+    <section class="projects-section">
+
+      <!-- TEKA -->
+      <article class="project-card featured">
+        <div class="project-badge">Escola da Nuvem</div>
+        <div class="project-header">
+          <div class="project-icon teka-icon">📚</div>
+          <div>
+            <h2>TEKA</h2>
+            <p class="project-subtitle">Gerenciamento de acervo literário para venda</p>
+          </div>
+        </div>
+        <p class="project-desc">
+          A TEKA é uma plataforma digital desenvolvida no programa <strong>AWS re/Start</strong> da Escola da Nuvem,
+          criada para conectar leitores e sebos em um único ambiente. O projeto nasceu da dificuldade real que muitos 
+          leitores enfrentam ao buscar livros usados em sebos próximos ou disponíveis online.
+        </p>
+        <div class="project-features">
+          <span><i class="fas fa-search"></i> Busca de livros usados</span>
+          <span><i class="fas fa-map-marker-alt"></i> Localização de sebos</span>
+          <span><i class="fas fa-heart"></i> Sistema de favoritos</span>
+          <span><i class="fas fa-star"></i> Avaliação de sebos</span>
+          <span><i class="fas fa-shopping-cart"></i> Compra via Pix/Cartão</span>
+        </div>
+        <div class="project-tech">
+          <span>React + Vite</span>
+          <span>Node.js + tRPC</span>
+          <span>PostgreSQL</span>
+          <span>AWS Lambda</span>
+          <span>CloudFront</span>
+        </div>
+      </article>
+
+      <!-- ALFABETIZA -->
+      <article class="project-card featured">
+        <div class="project-badge facul">Faculdade</div>
+        <div class="project-header">
+          <div class="project-icon alfa-icon">📖</div>
+          <div>
+            <h2>Alfabetiza</h2>
+            <p class="project-subtitle">Aprendendo a Aprender</p>
+          </div>
+        </div>
+        <p class="project-desc">
+          O Alfabetiza é um aplicativo mobile desenvolvido na faculdade com foco no combate ao 
+          <strong>analfabetismo funcional</strong> no Brasil — problema que afeta cerca de 38 milhões de brasileiros. 
+          O app oferece uma abordagem interativa e personalizada para que adultos possam desenvolver 
+          habilidades de leitura e escrita de forma eficaz e engajante.
+        </p>
+        <div class="project-features">
+          <span><i class="fas fa-user-cog"></i> Conteúdo personalizado</span>
+          <span><i class="fas fa-gamepad"></i> Experiência lúdica</span>
+          <span><i class="fas fa-users"></i> Comunidade online</span>
+          <span><i class="fas fa-chart-line"></i> Auto avaliação e feedback</span>
+          <span><i class="fas fa-fire"></i> Sistema de Streak e Rank</span>
+        </div>
+        <div class="project-tech">
+          <span>UI/UX Design</span>
+          <span>Figma</span>
+          <span>Lean Canvas</span>
+          <span>Marvel App (MVP)</span>
+        </div>
+      
+      </article>
+
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-socials">
+        <a href=https://github.com/di4nads aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href=https://www.linkedin.com/in/dianasilvati aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Diana da Silva. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
